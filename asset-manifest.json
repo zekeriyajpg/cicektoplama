@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cicektoplama/static/css/main.cb09a4e7.css",
+    "main.js": "/cicektoplama/static/js/main.739d1c0c.js",
+    "static/js/453.bf6ef6a5.chunk.js": "/cicektoplama/static/js/453.bf6ef6a5.chunk.js",
+    "index.html": "/cicektoplama/index.html",
+    "main.cb09a4e7.css.map": "/cicektoplama/static/css/main.cb09a4e7.css.map",
+    "main.739d1c0c.js.map": "/cicektoplama/static/js/main.739d1c0c.js.map",
+    "453.bf6ef6a5.chunk.js.map": "/cicektoplama/static/js/453.bf6ef6a5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cb09a4e7.css",
+    "static/js/main.739d1c0c.js"
+  ]
+}
